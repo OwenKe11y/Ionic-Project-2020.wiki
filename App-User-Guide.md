@@ -21,7 +21,10 @@ The article pages display multiple headline articles relating to the specific ca
 
 ## **Technical**  
 The Plugin used in this app was the In App Browser when an article is clicked.  
-I also used two way data binding by passing the URL 
+I also used two way data binding by passing the URL from each article page and passing it into my in app browser.  
+I took JSON data from https://newsapi.org/  
+The App navigates to 5 different page and back buttons have been added to each.
+The data entered into the log in page is displayed in the console and your first name is displayed on the top beside the "Welcome" label.
  
 
 
